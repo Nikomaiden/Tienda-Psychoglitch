@@ -1,107 +1,131 @@
 <!DOCTYPE html>
-<html lang ="es">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial ">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tienda Virtual Psychoglitch</title>
-    <link rel="stylesheet" href="/src/global.css">
-    <link rel="stylesheet" href="/src/pages/index.css">
-    <link rel="stylesheet" href="/src/producto.css">
-    <link rel="stylesheet" href="styles/home.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Estilos -->
+    <link rel="stylesheet" href="/src/styles/global.css">
+    <link rel="stylesheet" href="/src/styles/home.css">
+
+    <!-- Iconos -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <!-- HEADER -->
     <header class="main-header">
         <div id="header-contenido">
+            <!-- Logo -->
             <section class="header-logo">
                 <div class="logo">
-                    <img src="" alt="Logo TiendaVirtual" class="logo-img">
+                    <img src="" alt="Logo Tienda Virtual" class="logo-img">
                 </div>
             </section>
+
+            <!-- Buscador + Carrito -->
             <section class="section-busqueda">
                 <div class="container-busqueda">
-                    <input type="text" id="barrabusqueda"placeholder="Buscar">
+                    <input type="text" id="barrabusqueda" placeholder="Buscar">
                     <button class="boton-buscar"><i class="fas fa-search"></i></button>
                 </div>
-                <div class="carrrito-compras">
+                <div class="carrito-compras">
                     <div class="carrito-icono">
                         <i class="fas fa-shopping-cart"></i>
                     </div>
                 </div>
-                <nav class="main-nav">
-                    <a href="/public/index.html">Inicio</a>
-                    <a href="/public/consolas.html">Consolas</a>
-                    <a href="/public/videojuegos.html">Videojuegos</a>
-                    <a href="/public/accesorios.html">Accesorios</a>
-                    <a href="/public/tecnologia.html">Tecnologia</a>
             </section>
-            <div>
-                <h2>Lo mas buscado</h2>
-            </div>
-            <section class="sliders">
-                <div class="slider-masbuscado">
-                    <div>
-                        <img src="slider-1" alt="" loading="lazy" alt="1">
-                        <img src="slider-2" alt="" loading="lazy" alt="2">
-                        <img src="slider-3" alt="" loading="lazy" alt="3">
-                        <img src="slider-4" alt="" loading="lazy" alt="4">
-                    </div>
-                    <div class="slider-nav">
-                        <a href="#slider-1"></a>
-                        <a href="#slider-2"></a>
-                        <a href="#slider-3"></a>
-                        <a href="#slider-4"></a>
-                    </div>
-                </div>
-                <section class="destacados">
-                    <h2>Destacados</h2>
-                    <div class="destacados-grids">
-                        <div class="destacado">
-                            <div class="destacado-img">
-                                <img src="" alt="">
-                                <p><strong>$$PRECIO$$</strong></p>
-                                <p>Videojuego PS4</p>
-                                <button class="añadir-carrito">Agregar Carrito</button>
-                            </div>
-                        </div>
-                        <div class="destacado">
-                            <div class="destacado-img">
-                                <img src="" alt="">
-                                <p><strong>$$PRECIO$$</strong></p>
-                                <p>Videojuego Xbox One</p>
-                                <button class="añadir-carrito">Agregar Carrito</button>
-                            </div>
-                        </div>
-                        <div class="destacado">
-                            <div class="destacado-img">
-                                <img src="" alt="">
-                                <p><strong>$$PRECIO$$</strong></p>
-                                <p>Videojuego Nintendo</p>
-                                <button class="añadir-carrito">Agregar Carrito</button>
-                            </div>
-                        </div>
-                    </div>
-                </section>
 
-            </section>
+            <!-- Navegación -->
+            <nav class="main-nav">
+                <a href="/public/index.html">Inicio</a>
+                <a href="/public/consolas.html">Consolas</a>
+                <a href="/public/videojuegos.html">Videojuegos</a>
+                <a href="/public/accesorios.html">Accesorios</a>
+                <a href="/public/tecnologia.html">Tecnología</a>
             </nav>
         </div>
     </header>
-    
 
+    <!-- MAIN -->
+    <main>
+        <!-- Slider -->
+        <section class="sliders">
+            <h2>Lo más buscado</h2>
+            <div class="slider-masbuscado">
+                <img src="slider-1.jpg" alt="1" loading="lazy">
+                <img src="slider-2.jpg" alt="2" loading="lazy">
+                <img src="slider-3.jpg" alt="3" loading="lazy">
+                <img src="slider-4.jpg" alt="4" loading="lazy">
+
+                <div class="slider-nav">
+                    <a href="#slider-1"></a>
+                    <a href="#slider-2"></a>
+                    <a href="#slider-3"></a>
+                    <a href="#slider-4"></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Productos destacados -->
+        <section class="destacados">
+            <h2>Destacados</h2>
+            <div class="destacados-grids">
+                <div class="destacado">
+                    <img src="" alt="">
+                    <p><strong>$$PRECIO$$</strong></p>
+                    <p>Videojuego PS4</p>
+                    <button class="añadir-carrito">Agregar al carrito</button>
+                </div>
+                <div class="destacado">
+                    <img src="" alt="">
+                    <p><strong>$$PRECIO$$</strong></p>
+                    <p>Videojuego Xbox One</p>
+                    <button class="añadir-carrito">Agregar al carrito</button>
+                </div>
+                <div class="destacado">
+                    <img src="" alt="">
+                    <p><strong>$$PRECIO$$</strong></p>
+                    <p>Videojuego Nintendo</p>
+                    <button class="añadir-carrito">Agregar al carrito</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slider Marcas -->
+        <section class="slider-marcas">
+            <h2>Tus marcas favoritas</h2>
+            <div class="slide-track">
+                <div class="slide"><img src="" alt="Marca 1"></div>
+                <div class="slide"><img src="" alt="Marca 2"></div>
+                <div class="slide"><img src="" alt="Marca 3"></div>
+            </div>
+        </section>
+
+        <!-- Consolas -->
+        <section class="consolas-destacadas">
+            <h2>Consolas destacadas</h2>
+            <div class="consolas-grid">
+                <article class="producto">
+                    <img src="" alt="">
+                    <p>Playstation 4 usado</p>
+                    <p><strong>$800.000</strong></p>
+                    <button class="añadir-carrito">Agregar al carrito</button>
+                </article>
+                <article class="producto">
+                    <img src="" alt="">
+                    <p>Playstation 5</p>
+                    <p><strong>$1.800.000</strong></p>
+                    <button class="añadir-carrito">Agregar al carrito</button>
+                </article>
+                <article class="producto">
+                    <img src="" alt="">
+                    <p>Nintendo Switch OLED</p>
+                    <p><strong>$1.300.000</strong></p>
+                    <button class="añadir-carrito">Agregar al carrito</button>
+                </article>
+            </div>
+        </section>
+    </main>
 </body>
-
-
-
-
-
-
-
-
-
-
-
-
-
 </html>
